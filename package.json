@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-cathode-ray-oscilloscope",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reading an oscilloscope trace by Amer Karim: the period and frequency from the time base, the peak and peak-to-peak voltage from the Y gain, the rms of a sine, and the phase difference between two traces",
+  "type": "commonjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
